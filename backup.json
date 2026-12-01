@@ -104,5 +104,14 @@
         "image": "front_Schank+Builders_Schank+Builders+Logomark.png"
       }
 
+       {
+        "title": "Kiandra",
+        "type": "Custom Type",
+        "year": "2025",
+      "slug": "Kiandra",
+       "description": "Custom letters for a 56' sailboat, Kiandra, inspired by a German Grandfather and his merchant ship."
+        
+      },
+
 
     ]
