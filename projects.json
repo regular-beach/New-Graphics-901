@@ -5,7 +5,7 @@
   "year": "Ongoing",
   "slug": "Regular+Beach",
   "description": "Regular Beach is a brand, arts collective and media library building community in design and visual arts among other things. Visit the website to view ongoing projects.",
-  "image": "Regular+Beach_Regular+Beach+shirt3.jpg",
+  "image": "front_Regular+Beach_Regular+Beach+Party.jpg",
   "url": "https://regularbeach.com"
 },
   {
@@ -24,9 +24,29 @@
     "year": "2025-Ongoing",
     "slug": "Hendrix+Park",
     "description": "Hendrix Park is a one-person sewing studio making clothing with vintage industrial machines in Sausalito, CA. Hendrix Park has no desire for a rigid identity system. They like the brand to be a flexible and evolving collection of fun assets, just like their products! This is an ongoing collaboration that has included a custom shopify site, woven Label graphics, screenprinted hangtags & more.",
-    "image": "front_Hendrix+Park_Hendrix+Park_web1.jpg",
+    "image": "Hendrix+Park_Hendrix+Park+open+studio.mp4",
     "url": "https://hendrixpark.com/"
   }, 
+
+    {
+  "title": "Walk St. Helena Postcard",
+  "type": "Graphic design, digital publishing",
+  "year": "2026",
+  "slug": "Walk+St.+Helena+Postcard",
+  "description": "After recieving city funding from the Walking Routes, Trails, and Publicly Accessible Open Space report, Walk St. Helena is beginning community outreach programs. NG2 worked with Walk St. Helena to develop a new city map highlighting prevelant community features. The deliverables consisted of a 6x9 inch postcard and 36x24 inch poster. The map is a work in progress and will be updated as Walk St. Helena continues to develop their program.",
+  "image": "Walk+St.+Helena+Postcard_Walk+St.+Helena+Postcard1.png",
+  "url": "https://www.walksthelena.org/"
+},  
+
+  {
+  "title": "Bloke Knitwear",
+  "type": "Website",
+  "year": "2026",
+  "slug": "Bloke+Knitwear",
+  "description": "A custom Shopify site for bespoke knitwear brand creating high quality 1/1 handmade pieces with several collections released per year. This project is being developed in phases in collaboration with the Bloke founder. Phase 1 of the website has been completed.",
+  "image": "front_Bloke+Knitwear_Bloke+Knitwear.png",
+  "url": "https://blokeknitwear.com/"
+},  
 
     {
   "title": "Weather Report",
