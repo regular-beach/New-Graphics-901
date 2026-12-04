@@ -8,26 +8,6 @@
   "image": "front_Regular+Beach_Regular+Beach+Party.jpg",
   "url": "https://regularbeach.com"
 },
-  {
-  "title": "Proof Lab Site",
-  "type": "Website",
-  "year": "2025-Ongoing",
-  "slug": "Proof+Lab+Site",
-  "description": "Shopify site and studio photography for Proof Lab Surf Shop working closely with owner Will Hutchinson. after launching in early December '25, the site is being slowly built upon to reinforce Proof Lab's brand and community involvement. Thank you Mike McKay for photography consulting.",
-  "image": "Proof+Lab+Site_Proof+Lab+Site.jpg",
-  "url": "https://www.prooflab.com/"
-}, 
-  
-  {
-    "title": "Hendrix Park",
-    "type": "Website, Brand design",
-    "year": "2025-Ongoing",
-    "slug": "Hendrix+Park",
-    "description": "Hendrix Park is a one-person sewing studio making clothing with vintage industrial machines in Sausalito, CA. Hendrix Park has no desire for a rigid identity system. They like the brand to be a flexible and evolving collection of fun assets, just like their products! This is an ongoing collaboration that has included a custom shopify site, woven Label graphics, screenprinted hangtags & more.",
-    "image": "front_Hendrix+Park_Hendrix+Park_1.jpg",
-    "url": "https://hendrixpark.com/"
-  }, 
-
     {
   "title": "Walk St. Helena Postcard",
   "type": "Graphic design",
@@ -37,8 +17,16 @@
   "image": "Walk+St.+Helena+Postcard_Walk+St.+Helena+Postcard1.png",
   "url": "https://www.walksthelena.org/"
 },  
-
   {
+    "title": "Hendrix Park",
+    "type": "Website, Brand design",
+    "year": "2025-Ongoing",
+    "slug": "Hendrix+Park",
+    "description": "Hendrix Park is a one-person sewing studio making clothing with vintage industrial machines in Sausalito, CA. Hendrix Park has no desire for a rigid identity system. They like the brand to be a flexible and evolving collection of fun assets, just like their products! This is an ongoing collaboration that has included a custom shopify site, woven Label graphics, screenprinted hangtags & more.",
+    "image": "front_Hendrix+Park_Hendrix+Park_1.jpg",
+    "url": "https://hendrixpark.com/"
+  }, 
+    {
   "title": "Bloke Knitwear",
   "type": "Website",
   "year": "2026",
@@ -47,6 +35,15 @@
   "image": "front_Bloke+Knitwear_Bloke+Knitwear.png",
   "url": "https://blokeknitwear.com/"
 },  
+  {
+  "title": "Proof Lab Site",
+  "type": "Website",
+  "year": "2025-Ongoing",
+  "slug": "Proof+Lab+Site",
+  "description": "Shopify site and studio photography for Proof Lab Surf Shop working closely with owner Will Hutchinson. after launching in early December '25, the site is being slowly built upon to reinforce Proof Lab's brand and community involvement. Thank you Mike McKay for photography consulting.",
+  "image": "Proof+Lab+Site_Proof+Lab+Site.jpg",
+  "url": "https://www.prooflab.com/"
+},   
 
     {
   "title": "Weather Report",
@@ -105,6 +102,5 @@
     "image": "front_ZMDF_ZMDF_01.gif"
   
   }
-
 
   ]
